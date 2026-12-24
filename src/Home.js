@@ -46,7 +46,6 @@ export default function Home() {
           <Link to="/" className="brand"><LogoIcon aria-hidden="true" />Algoritmalar</Link>
           <div>
             <a href="#algoritmalar">Tüm algoritmalar</a>
-            <Link to="/kmeans">Kendi verin</Link>
           </div>
         </nav>
         <div className="hero-text">
@@ -61,9 +60,6 @@ export default function Home() {
       <Catalogue />
       <footer className="foot">
         <p>Bütün hesaplar tarayıcında yapılır. Veriler her seferinde yeniden üretilen örneklerdir.</p>
-        <p>
-          Kendi sayılarını ya da CSV dosyanı 2 boyutlu denemek için <Link to="/kmeans">K-Means</Link> ve <Link to="/knn">k-NN</Link> hesaplayıcıları.
-        </p>
       </footer>
     </div>
   );

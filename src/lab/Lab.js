@@ -2,7 +2,7 @@ import React, { useCallback, useDeferredValue, useEffect, useMemo, useRef, useSt
 import { Link, NavLink, Navigate, useParams } from 'react-router-dom';
 import { ALGORITHMS, byId, defaults } from '../algorithms';
 import {
-  ALGORITHM_ICONS, ArrowRightIcon, DieIcon, HouseIcon, PauseIcon, PlayIcon, RestartIcon,
+  ALGORITHM_ICONS, DieIcon, HouseIcon, PauseIcon, PlayIcon, RestartIcon,
   StepBackIcon, StepForwardIcon, ViewfinderIcon,
 } from '../icons';
 import StageCanvas, { reducedMotion } from '../scene/StageCanvas';
@@ -191,12 +191,6 @@ function Workbench({ algo }) {
             <dt>Zorlandığı yer</dt>
             <dd>{algo.bad}</dd>
           </dl>
-          {algo.classic && (
-            <Link className="text-button" to={algo.classic.to}>
-              {algo.classic.label}
-              <ArrowRightIcon aria-hidden="true" />
-            </Link>
-          )}
         </section>
       </aside>
     </div>

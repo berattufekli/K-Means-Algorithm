@@ -57,9 +57,6 @@
   .home .tile { height: 400px; }
   .group .tile .tile-text { left: var(--edge); right: var(--edge); }
 }
-@media (max-width: 480px) {
-  .top > div a:last-child { display: none !important; }
-}
 /* Dragging a full-screen canvas would trap the page scroll on touch screens. */
 @media (pointer: coarse) {
   .hero .stage-canvas { pointer-events: none; }

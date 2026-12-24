@@ -77,7 +77,7 @@ function run({ surface, lr, beta, seed }) {
   };
   const steps = [];
   for (let t = 0; t <= count; t++) {
-    const losses = paths.map((p) => f(...p[t]) - lo);
+    const losses = paths.map((p) => Math.max(0, f(...p[t]) - lo));
     const best = losses.indexOf(Math.min(...losses));
     const last = t === count;
     steps.push({

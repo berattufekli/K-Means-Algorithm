@@ -81,7 +81,6 @@ const knn = {
     { label: 'Tek komşuya güven', note: 'k = 1 iken tek bir aykırı nokta kararı değiştirir.', params: { k: 1, spread: 0.36 } },
     { label: 'Kalabalığa sor', note: 'k büyüdükçe karar daha az oynar.', params: { k: 15, spread: 0.36 } },
   ],
-  classic: { to: '/knn', label: 'Kendi verinle 2B hesapla' },
   run,
 };
 export default knn;

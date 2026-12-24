@@ -119,7 +119,6 @@ const kmeans = {
     { label: 'Kötü bir başlangıç yap', note: 'Merkezler rastgele düşünce iki grup tek renkte kalabilir.', params: { init: 'random' }, seed: 1 },
     { label: 'K sayısını yanlış seç', note: 'Dört grup varken iki küme istersen ne olur?', params: { data: 'blobs', k: 2 } },
   ],
-  classic: { to: '/kmeans', label: 'Kendi verinle 2B hesapla' },
   run,
 };
 export default kmeans;

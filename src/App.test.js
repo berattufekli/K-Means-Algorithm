@@ -36,3 +36,9 @@ test('lab steps forward and back, and settings change the run', async () => {
   fireEvent.click(screen.getByRole('button', { name: 'Önceki adım' }));
   expect(screen.getByRole('heading', { name: 'Boyanmamış veri' })).toBeInTheDocument();
 });
+
+test.each([['/kmeans', 'K-Means'], ['/kmeans/iteration', 'K-Means'], ['/knn/result', 'k-NN']])('%s leads to the 3D lab', async (path, name) => {
+  window.history.pushState({}, '', path);
+  render(<App />);
+  expect(await screen.findByRole('heading', { level: 1, name })).toBeInTheDocument();
+});

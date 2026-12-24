@@ -3,11 +3,6 @@ import { BrowserRouter as Router, Navigate, Route, Routes } from 'react-router-d
 
 const Home = lazy(() => import('./Home'));
 const Lab = lazy(() => import('./lab/Lab'));
-const Legacy = lazy(() => import('./legacy/Legacy'));
-const KMeans = lazy(() => import('./legacy/KMeans'));
-const Iteration = lazy(() => import('./legacy/Iteration'));
-const Knn = lazy(() => import('./legacy/Knn'));
-const Result = lazy(() => import('./legacy/Result'));
 
 export default function App() {
   return (
@@ -17,12 +12,9 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/lab" element={<Navigate to="/lab/k-means" replace />} />
           <Route path="/lab/:id" element={<Lab />} />
-          <Route element={<Legacy />}>
-            <Route path="/kmeans" element={<KMeans />} />
-            <Route path="/kmeans/iteration" element={<Iteration />} />
-            <Route path="/knn" element={<Knn />} />
-            <Route path="/knn/result" element={<Result />} />
-          </Route>
+          {/* The old 2D calculators are closed; their addresses lead to the 3D versions. */}
+          <Route path="/kmeans/*" element={<Navigate to="/lab/k-means" replace />} />
+          <Route path="/knn/*" element={<Navigate to="/lab/k-nn" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>
