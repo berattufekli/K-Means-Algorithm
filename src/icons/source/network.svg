@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-aliases="neural sinir-agi" data-waive-off-grid="diagonals end on the round balls at 45 degrees">
+  <circle cx="5" cy="5" r="3"/>
+  <circle cx="5" cy="5" r="3" data-role="silhouette"/>
+  <circle cx="19" cy="5" r="3"/>
+  <circle cx="19" cy="5" r="3" data-role="silhouette"/>
+  <circle cx="5" cy="19" r="3"/>
+  <circle cx="5" cy="19" r="3" data-role="silhouette"/>
+  <circle cx="19" cy="19" r="3"/>
+  <circle cx="19" cy="19" r="3" data-role="silhouette"/>
+  <path d="M7.121 7.121 16.879 16.879"/>
+  <path d="M16.879 7.121 7.121 16.879"/>
+</svg>

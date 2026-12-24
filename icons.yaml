@@ -1,0 +1,21 @@
+product: Site that shows machine learning algorithms working step by step in 3D, for students
+personality: [clear, tactile, curious]
+sizes: [24, 48]
+dir: src/icons
+avoid: [brains or robots for machine learning, letters or numbers inside icons, sparkles]
+
+dna:
+  style: duotone
+  stroke: 2
+  duotoneOpacity: 0.25
+  grid: 24
+  padding: 1
+  keylines: { circle: 20, square: 18, portrait: [16, 20], landscape: [20, 16] }
+  corners: { family: circular, radius: { large: 2, small: 1 }, largeThreshold: 8 }
+  caps: round
+  joins: round
+  angles: [0, 45, 90]
+  detail: medium
+  minGap: 2
+  badge: { position: bottom-right, size: 8, gap: 2 }
+  signature: data points are always drawn as round balls, like the balls in the 3D scenes

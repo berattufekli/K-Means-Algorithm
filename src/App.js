@@ -1,28 +1,31 @@
-import './App.css';
-import { ChakraProvider } from '@chakra-ui/react';
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Iteration from './Iteration';
-import KMeans from './KMeans';
-import Home from './Home';
-import Knn from './Knn';
-import Result from './Result';
-import NavBar from './NavBar';
+import React, { Suspense, lazy } from 'react';
+import { BrowserRouter as Router, Navigate, Route, Routes } from 'react-router-dom';
 
-function App() {
+const Home = lazy(() => import('./Home'));
+const Lab = lazy(() => import('./lab/Lab'));
+const Legacy = lazy(() => import('./legacy/Legacy'));
+const KMeans = lazy(() => import('./legacy/KMeans'));
+const Iteration = lazy(() => import('./legacy/Iteration'));
+const Knn = lazy(() => import('./legacy/Knn'));
+const Result = lazy(() => import('./legacy/Result'));
+
+export default function App() {
   return (
     <Router>
-      <ChakraProvider>
-        <NavBar />
+      <Suspense fallback={null}>
         <Routes>
-          <Route exact path="/" element={<Home />} />
-          <Route path="/kmeans" element={<KMeans />} />
-          <Route path="/kmeans/iteration" element={<Iteration />} />
-          <Route path="/knn" element={<Knn />} />
-          <Route path="/knn/result" element={<Result />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/lab" element={<Navigate to="/lab/k-means" replace />} />
+          <Route path="/lab/:id" element={<Lab />} />
+          <Route element={<Legacy />}>
+            <Route path="/kmeans" element={<KMeans />} />
+            <Route path="/kmeans/iteration" element={<Iteration />} />
+            <Route path="/knn" element={<Knn />} />
+            <Route path="/knn/result" element={<Result />} />
+          </Route>
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </ChakraProvider>
+      </Suspense>
     </Router>
   );
 }
-
-export default App;

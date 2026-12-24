@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
-:root {
+body.legacy {
   --bg-main: #090d16;
   --bg-card: rgba(17, 24, 39, 0.6);
   --border-color: rgba(255, 255, 255, 0.08);
@@ -13,7 +13,7 @@
   --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
 }
 
-body {
+body.legacy {
   margin: 0;
   padding: 0;
   background-color: var(--bg-main) !important;
@@ -25,25 +25,25 @@ body {
 }
 
 /* Premium smooth scrollbar */
-::-webkit-scrollbar {
+body.legacy::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 
-::-webkit-scrollbar-track {
+body.legacy::-webkit-scrollbar-track {
   background: var(--bg-main);
 }
 
-::-webkit-scrollbar-thumb {
+body.legacy::-webkit-scrollbar-thumb {
   background: rgba(255, 255, 255, 0.1);
   border-radius: 9999px;
 }
 
-::-webkit-scrollbar-thumb:hover {
+body.legacy::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.2);
 }
 
-code {
+body.legacy code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 }
 

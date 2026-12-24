@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-aliases="decision tree karar-agaci">
+  <rect x="9" y="2" width="6" height="6" rx="1"/>
+  <rect x="9" y="2" width="6" height="6" rx="1" data-role="silhouette"/>
+  <circle cx="5" cy="19" r="3"/>
+  <circle cx="5" cy="19" r="3" data-role="silhouette"/>
+  <circle cx="19" cy="19" r="3"/>
+  <circle cx="19" cy="19" r="3" data-role="silhouette"/>
+  <path d="M12 8v4"/>
+  <path d="M5 16v-2a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2"/>
+</svg>

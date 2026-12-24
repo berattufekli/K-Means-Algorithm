@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-aliases="k-nn knn nearest" data-waive-off-grid="spokes end on the round balls at 45 degrees" data-waive-gap="spokes meet at the small centre ball by design">
+  <circle cx="12" cy="13" r="2.5"/>
+  <circle cx="12" cy="13" r="2.5" data-role="silhouette"/>
+  <circle cx="12" cy="4" r="2"/>
+  <circle cx="12" cy="4" r="2" data-role="silhouette"/>
+  <circle cx="5" cy="20" r="2"/>
+  <circle cx="5" cy="20" r="2" data-role="silhouette"/>
+  <circle cx="19" cy="20" r="2"/>
+  <circle cx="19" cy="20" r="2" data-role="silhouette"/>
+  <path d="M12 6v4.5"/>
+  <path d="M10.232 14.768 6.414 18.586"/>
+  <path d="M13.768 14.768 17.586 18.586"/>
+</svg>

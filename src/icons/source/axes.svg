@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-aliases="pca components">
+  <path d="M3 21 21 3"/>
+  <path d="M14 3h7v7"/>
+  <path d="M12 12 19 19"/>
+  <path d="M19 13.5V19h-5.5"/>
+  <circle cx="5.5" cy="7" r="2.5"/>
+  <circle cx="5.5" cy="7" r="2.5" data-role="silhouette"/>
+</svg>
